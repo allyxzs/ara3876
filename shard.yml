@@ -1,0 +1,10 @@
+name: ara3876
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Accessible Play Planner — planner of accessible games adaptations with steps, estimated costs and priorities (ARA 3876, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3876:
+    main: src/main.cr
